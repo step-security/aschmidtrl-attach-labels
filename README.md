@@ -26,10 +26,11 @@ on: pull_request
 jobs:
   auto-merge:
     - name: Merge
-      uses: step-security/aschmidtrl-attach-labels@v1
-      with: |
-        hello
-        bye
+        uses: step-security/aschmidtrl-attach-labels@v1
+        with:
+          labels: |
+            hello
+            bye
 ```
 
 ### Action inputs
