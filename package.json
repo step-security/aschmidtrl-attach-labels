@@ -1,0 +1,45 @@
+{
+  "name": "aschmidtrl-attach-labels",
+  "version": "1.0.0",
+  "description": "Merge PR automatically",
+  "main": "lib/main.js",
+  "scripts": {
+    "build": "tsc",
+    "format": "prettier --write **/*.ts",
+    "format-check": "prettier --check **/*.ts",
+    "lint": "eslint src/**/*.ts",
+    "package": "ncc build --source-map --license licenses.txt",
+    "test": "jest",
+    "all": "npm run build && npm run format && npm run lint && npm run package && npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/step-security/aschmidtrl-attach-labels.git"
+  },
+  "keywords": [
+    "actions",
+    "node",
+    "setup"
+  ],
+  "author": "step-security",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.2.6",
+    "@actions/github": "^4.0.0",
+    "axios": "^1.21.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^26.0.15",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/parser": "^4.8.2",
+    "@vercel/ncc": "^0.45.0",
+    "eslint": "^7.14.0",
+    "eslint-plugin-github": "^4.1.1",
+    "eslint-plugin-jest": "^24.1.3",
+    "jest": "^24.9.0",
+    "jest-circus": "^26.6.1",
+    "prettier": "2.1.2",
+    "ts-jest": "^24.3.0",
+    "typescript": "^4.9.5"
+  }
+}
