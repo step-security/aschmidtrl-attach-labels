@@ -1,3 +1,3 @@
-[[IgnoreVulns]]
+[[IgnoredVulns]]
 id = "GHSA-c6wh-w8c3-cv3g"
 reason = "glob is a dev dependency not bundled into dist and does not affect action runtime"
