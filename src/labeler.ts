@@ -15,7 +15,7 @@ export class Labeler {
     const client = github.getOctokit(this.cfg.token)
     const {owner, repo, labels, number} = this.cfg
 
-    await client.issues.addLabels({
+    await client.rest.issues.addLabels({
       labels,
       owner,
       repo,

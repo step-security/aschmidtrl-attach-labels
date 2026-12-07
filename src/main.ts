@@ -1,6 +1,6 @@
 import * as github from '@actions/github'
 import * as core from '@actions/core'
-import {Inputs, Labeler} from './labeler'
+import {Inputs, Labeler} from './labeler.js'
 import {inspect} from 'util'
 import fs from 'fs'
 import axios, {isAxiosError} from 'axios'
